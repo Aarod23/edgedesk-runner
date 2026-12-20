@@ -1,8 +1,9 @@
 # Edge Desk Mac research runner (built 2026-12-20)
 
 Hands-free research batches on Adrian's Mac. Private repo **Aarod23/edgedesk-runner** (Adrian creates it; GitHub won't let
-Claude create repos). A launchd agent on the Mac (`com.edgedesk.runner`) checks the repo's `main` branch every 30 seconds
-with one `git ls-remote`, runs each new job once, and pushes results back. Research only.
+Claude create repos). A cron line on the Mac (`runner.py --twice`, every minute = a check every 30 seconds; replaced the
+launchd agent, which never started when set up over SSH) checks the repo's `main` branch with one `git ls-remote`, runs each
+new job once, and pushes results back. Research only.
 
 ## Submit a job (any thread or the nightly routine)
 Attach the repo with add_repo (owner Aarod23, repo edgedesk-runner, access push), then push to `main`:
@@ -17,7 +18,7 @@ Attach the repo with add_repo (owner Aarod23, repo edgedesk-runner, access push)
   cache kept between jobs (put HistData zips etc. here), `$EDGEDESK` = ~/EdgeDesk (read-only), `$TMPDIR`, `$JOB_ID`.
 - Jobs may READ ~/EdgeDesk data (quantlab/data, earlier batches' work/zips, logs). They can't write anywhere in the home folder
   except their job folder, `$OUT`, `$TMPDIR` and `$CACHE` (macOS sandbox; the write fails). They can't read keys.json, any
-  *.env / *secret* / *credential* / *.pem / *.key file under ~/EdgeDesk, ~/.ssh, the keychain, ~/.aws, gh config, .netrc.
+  *.env / *secret* / *credential* / *.pem / *.key / *signin* / *login* / *passw* / *token* / *cookie* file under ~/EdgeDesk, ~/.ssh, the keychain, ~/.aws, gh config, .netrc.
   Network is open (free data downloads). Jobs must not kill processes, place orders, sign in anywhere or touch the engine;
   engine changes still go to Adrian by hand with his yes.
 - Runs only outside 9:25 AM-4:05 PM ET Monday-Friday. A job still running at 9:25 AM is stopped and rerun after 4:05 PM
@@ -45,6 +46,10 @@ Is it alive? `gh api 'repos/Aarod23/edgedesk-runner/contents/heartbeat.txt?ref=h
     scp -i $HOME\.ssh\mac_admin_ed25519 $HOME\Downloads\setup_runner.sh arod@100.109.13.54:~/
     ssh -i $HOME\.ssh\mac_admin_ed25519 arod@100.109.13.54 "bash ~/setup_runner.sh"
 It prints a PUBLIC key line; that goes in as a deploy key with write access on the repo (Claude can add it if pasted).
+
+## Live test 2026-12-20 12:28 ET (job 20261220-0001-hello, run by hand)
+Done in 5 s: Python 3.12.16 + numpy 2.5.5; keys.json, ~/.ssh, ~/EdgeDesk/scripts and home writes blocked; $OUT, $CACHE,
+internet allowed. Results pushed to the repo.
 
 ## Tested here (Linux, test mode without the macOS sandbox, local bare repo)
 Queues during market hours and runs after 4:05 PM ET; done / failed / rejected statuses; symlink and hard-link outputs skipped;
