@@ -1,0 +1,17 @@
+{
+ "id": "20261220-0001-hello",
+ "runner": "1.0 (2026-12-20)",
+ "host": "arods-Mac-mini.local",
+ "title": "first test: environment and sandbox check",
+ "attempt": 1,
+ "timeout_min": 5,
+ "started_et": "2026-12-20 12:28:38",
+ "ended_et": "2026-12-20 12:28:43",
+ "minutes": 0.1,
+ "exit_code": 0,
+ "state": "done",
+ "final": true,
+ "out_files": 2,
+ "out_bytes": 3,
+ "skipped": []
+}
