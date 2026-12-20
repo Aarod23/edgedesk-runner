@@ -1,0 +1,17 @@
+{
+ "id": "20261220-1805-gold-silver",
+ "runner": "1.1 (2026-12-20)",
+ "host": "arods-Mac-mini.local",
+ "title": "Part D: gold 15-min breakout and silver opening range, 2010-26 (research only)",
+ "attempt": 1,
+ "timeout_min": 120,
+ "started_et": "2026-12-20 12:57:35",
+ "ended_et": "2026-12-20 13:01:14",
+ "minutes": 3.7,
+ "exit_code": 0,
+ "state": "done",
+ "final": true,
+ "out_files": 1,
+ "out_bytes": 941907,
+ "skipped": []
+}
