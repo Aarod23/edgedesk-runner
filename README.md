@@ -51,8 +51,13 @@ It prints a PUBLIC key line; that goes in as a deploy key with write access on t
 Done in 5 s: Python 3.12.16 + numpy 2.5.5; keys.json, ~/.ssh, ~/EdgeDesk/scripts and home writes blocked; $OUT, $CACHE,
 internet allowed. Results pushed to the repo.
 
+## Automatic pickup checked 2026-12-20 12:36 ET
+After the cron fix (runner 1.1), job 20261220-0002-auto-check was pushed at 12:36:28 ET and ran by itself at 12:36:35
+(done in 5 s, results back at 12:36:40). Cron line: `* * * * * ~/EdgeDesk/.venv/bin/python ~/EdgeDesk/runner/runner.py --twice`;
+the Mac's other cron line is kept (backup in state/crontab.before-runner).
+
 ## Tested here (Linux, test mode without the macOS sandbox, local bare repo)
 Queues during market hours and runs after 4:05 PM ET; done / failed / rejected statuses; symlink and hard-link outputs skipped;
 job stopped at the open is requeued and rerun; a job pushed while results are being pushed (rebase); state file lost ->
-finished jobs are not rerun; heartbeat branch. Not testable here: macOS sandbox-exec and launchd (setup self-tests the sandbox
+finished jobs are not rerun; heartbeat branch; --twice. Not testable here: macOS sandbox-exec and cron (setup self-tests the sandbox
 on the Mac and refuses to turn on if it doesn't block what it should).
