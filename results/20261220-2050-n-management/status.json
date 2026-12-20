@@ -1,0 +1,17 @@
+{
+ "id": "20261220-2050-n-management",
+ "runner": "1.1 (2026-12-20)",
+ "host": "arods-Mac-mini.local",
+ "title": "Part M: book N exits and gap filter on NSX 2010-26 (research only)",
+ "attempt": 1,
+ "timeout_min": 90,
+ "started_et": "2026-12-20 15:40:35",
+ "ended_et": "2026-12-20 15:41:11",
+ "minutes": 0.6,
+ "exit_code": 0,
+ "state": "done",
+ "final": true,
+ "out_files": 1,
+ "out_bytes": 506538,
+ "skipped": []
+}
