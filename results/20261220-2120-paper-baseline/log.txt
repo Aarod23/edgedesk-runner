@@ -1,0 +1,18 @@
+[runner] 20261220-2120-paper-baseline try 1 started 2026-12-20 21:07:07 ET, limit 10 min
+== time zone
+Sun Dec 20 21:07:08 EST 2026
+EST
+lrwxr-xr-x  1 root  wheel  42 Mar 27  2024 /etc/localtime -> /var/db/timezone/zoneinfo/America/New_York
+Paper trackers weekly read, 2026-12-20 (paper only, no orders).
+N2 tracker last updated 2026-12-19 21:24; last weekday before today 2026-12-18.
+Book N signals, R at 2x cost, to date: n 17, mean +0.078R (+/- 0.57 at 2 SE), wins 35%   (backtest ~+0.06)
+Book N signals, gross R, to date: n 17, mean +0.117R (+/- 0.58 at 2 SE), wins 35%   (backtest ~+0.08)
+Book N signals, R at 2x cost, last 7 days: n 3, mean +0.158R (+/- 1.69 at 2 SE), wins 33%
+Strong-open days (N2 doubles these): n 10, mean +0.379R (+/- 0.91 at 2 SE), wins 40%
+Lucid Daily (EOD) | N2 doubled on strong opens: eval, balance +3581, bought 1, paid to you $0, net $-90
+Lucid Daily (EOD) | N $250: eval, balance +1607, bought 1, paid to you $0, net $-90
+Lucid Flex | N2 doubled on strong opens: eval, balance +3581, bought 1, paid to you $0, net $-90
+Lucid Flex | N $250: eval, balance +1607, bought 1, paid to you $0, net $-90
+Overnight F1d, R at 2x: n 10, mean +0.151R (+/- 0.53 at 2 SE), wins 60%   (backtest +0.03; F1d needs ~70 nights)
+Overnight F1a, R at 2x: n 27, mean -0.130R (+/- 0.31 at 2 SE), wins 44%   (backtest -0.01; F1d needs ~70 nights)
+Reading: with R spread about 1 per trade, the 2 SE band is wide until ~100 trades; a mean inside it is in line with the backtest.
