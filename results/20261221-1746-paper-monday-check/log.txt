@@ -1,0 +1,57 @@
+[runner] 20261221-1746-paper-monday-check try 1 started 2026-12-21 17:46:05 ET, limit 10 min
+== ls paper_n2
+total 24
+drwxr-xr-x   5 arod  staff   160 Dec 19 21:24 .
+drwxr-xr-x  36 arod  staff  1152 Dec 21 17:42 ..
+-rw-r--r--   1 arod  staff   829 Dec 19 21:24 state.json
+-rw-r--r--   1 arod  staff  1360 Dec 19 21:24 summary.txt
+-rw-r--r--   1 arod  staff  1179 Dec 19 21:24 trades.csv
+== ls paper_night
+total 64
+drwxr-xr-x   6 arod  staff    192 Dec 20 21:48 .
+drwxr-xr-x  36 arod  staff   1152 Dec 21 17:42 ..
+-rw-r--r--   1 arod  staff   1101 Dec 20 21:48 cron.log
+-rw-r--r--   1 arod  staff  18244 Dec 19 21:24 state.json
+-rw-r--r--   1 arod  staff    546 Dec 19 21:24 summary.txt
+-rw-r--r--   1 arod  staff   3011 Dec 19 21:24 trades.csv
+== cron.log tail
+30 17 Applications Desktop Documents Downloads EdgeDesk EdgeDesk-backup-202612072102 Library Movies Music Pictures Public TradingAgentsBot TradingAgentsBot_src TradingBotAI TradingBot_retired_20261107-1232 alpaca5m.tgz apply_keepalive.py apply_mnq350.py edgedesk_prelogin.sh edgedesk_prelogin_host.sh export_books.py kalshi15 kalshi15.zip newedge_bundle.sh night_bundle.sh paper_bundle.sh pc_headless_rehearsal.log pc_headless_test.log propbot realfut_bundle.sh second series_books.json setup_runner.sh sunday wake-pc.py Applications Desktop Documents Downloads EdgeDesk EdgeDesk-backup-202612072102 Library Movies Music Pictures Public TradingAgentsBot TradingAgentsBot_src TradingBotAI TradingBot_retired_20261107-1232 alpaca5m.tgz apply_keepalive.py apply_mnq350.py edgedesk_prelogin.sh edgedesk_prelogin_host.sh export_books.py kalshi15 kalshi15.zip newedge_bundle.sh night_bundle.sh paper_bundle.sh pc_headless_rehearsal.log pc_headless_test.log propbot realfut_bundle.sh second series_books.json setup_runner.sh sunday wake-pc.py 1-5 /bin/bash /Users/arod/EdgeDesk/paper_night_code/run_paper.sh
+== paper_n2/summary.txt
+Paper N2 tracker, 17 trade days since 2026-10-29 (17 new this run). Paper only, no orders.
+Lucid Daily (EOD) | N2 doubled on strong opens: eval, balance +3581, accounts bought 1, paid to you $0, fees $90.4, net $-90
+Lucid Daily (EOD) | N $250: eval, balance +1607, accounts bought 1, paid to you $0, fees $90.4, net $-90
+Lucid Flex | N2 doubled on strong opens: eval, balance +3581, accounts bought 1, paid to you $0, fees $89.9, net $-90
+Lucid Flex | N $250: eval, balance +1607, accounts bought 1, paid to you $0, fees $89.9, net $-90
+New days: 2026-10-29 S -0.93R strong x2 (1 ct, $risk/ct 405), 2026-11-02 S -0.90R (1 ct, $risk/ct 410), 2026-11-03 L -0.09R strong x2 (1 ct, $risk/ct 452), 2026-11-05 S +2.90R strong x2 (1 ct, $risk/ct 451), 2026-11-09 L +2.20R strong x2 (1 ct, $risk/ct 494), 2026-11-16 S +0.65R strong x2 (0 ct, $risk/ct 574), 2026-11-19 L -1.00R strong x2 (0 ct, $risk/ct 613), 2026-11-20 S -0.89R strong x2 (0 ct, $risk/ct 685), 2026-11-24 S -0.44R (0 ct, $risk/ct 771), 2026-11-25 S -0.54R strong x2 (0 ct, $risk/ct 768), 2026-11-30 L +0.30R (0 ct, $risk/ct 740), 2026-12-07 S -0.22R (0 ct, $risk/ct 682), 2026-12-08 L -0.54R (0 ct, $risk/ct 653), 2026-12-11 L +0.36R (0 ct, $risk/ct 682), 2026-12-14 L -0.30R strong x2 (0 ct, $risk/ct 631), 2026-12-16 L -1.02R (0 ct, $risk/ct 549), 2026-12-17 L +1.80R strong x2 (0 ct, $risk/ct 554)
+== paper_n2/trades.csv tail
+2026-12-11,1,False,26164.25,340.98,26296.0,0.3864,0.3557,-141.0
+2026-12-14,1,True,26538.0,315.64,26454.36,-0.265,-0.2986,-83.64
+2026-12-16,1,False,26417.75,274.72,26147.53,-0.9836,-1.0221,-270.22
+2026-12-17,1,True,27105.0,277.08,27613.25,1.8343,1.7952,-30.0
+== paper_night/summary.txt
+Overnight Nasdaq log (F1d vs plain overnight long F1a) - PAPER ONLY, no orders. Updated 2026-12-19 21:24 ET
+Weak-close history: 489 sessions (HistData NSXUSD 466 sessions)
+F1d: 10 nights, mean R at 2x +0.151, total $ at 2x +2413, wins 60%, worst open loss $-599
+F1a: 27 nights, mean R at 2x -0.130, total $ at 2x +817, wins 44%, worst open loss $-609
+Backtest reference (2x): F1d +0.034 fit, +0.065/+0.003/+0.026 in 2022-23/2024/2025-26; F1a -0.012 in 2022-26.
+F1d earns a re-test only if, after ~70 nights, it beats F1a and stays above 0 at 2x.
+== paper_night/trades.csv tail
+2026-12-16,F1d,-0.00922,,26111.75,26371.75,342.29,0.7596,0.7289,1.0,499.01,-599.0
+2026-12-17,F1a,-0.00273,,26608.5,26977.5,335.91,1.0985,1.0666,1.0,716.57,-214.5
+2026-12-17,F1d,-0.00273,,26608.5,26977.5,335.91,1.0985,1.0666,1.0,716.57,-214.5
+2026-12-18,F1a,0.00156,,27476.75,27590.25,333.61,0.3402,0.3072,1.0,204.97,-212.0
+== state updated
+ "updated": "2026-12-19 21:24:49.030843",
+Paper trackers weekly read, 2026-12-21 (paper only, no orders).
+N2 tracker last updated 2026-12-19 21:24; last weekday before today 2026-12-18.
+Book N signals, R at 2x cost, to date: n 17, mean +0.078R (+/- 0.57 at 2 SE), wins 35%   (backtest ~+0.06)
+Book N signals, gross R, to date: n 17, mean +0.117R (+/- 0.58 at 2 SE), wins 35%   (backtest ~+0.08)
+Book N signals, R at 2x cost, last 7 days: n 3, mean +0.158R (+/- 1.69 at 2 SE), wins 33%
+Strong-open days (N2 doubles these): n 10, mean +0.379R (+/- 0.91 at 2 SE), wins 40%
+Lucid Daily (EOD) | N2 doubled on strong opens: eval, balance +3581, bought 1, paid to you $0, net $-90
+Lucid Daily (EOD) | N $250: eval, balance +1607, bought 1, paid to you $0, net $-90
+Lucid Flex | N2 doubled on strong opens: eval, balance +3581, bought 1, paid to you $0, net $-90
+Lucid Flex | N $250: eval, balance +1607, bought 1, paid to you $0, net $-90
+Overnight F1d, R at 2x: n 10, mean +0.151R (+/- 0.53 at 2 SE), wins 60%   (backtest +0.03)
+Overnight F1a, R at 2x: n 27, mean -0.130R (+/- 0.31 at 2 SE), wins 44%   (backtest -0.01)
+Reading: with R spread about 1 per trade, the 2 SE band is wide until ~100 trades; a mean inside it is in line with the backtest.

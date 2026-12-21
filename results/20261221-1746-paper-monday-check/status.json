@@ -1,0 +1,17 @@
+{
+ "id": "20261221-1746-paper-monday-check",
+ "runner": "1.1 (2026-12-20)",
+ "host": "arods-Mac-mini.local",
+ "title": "Paper trackers: confirm Monday's 5:30 PM run (read only, paper)",
+ "attempt": 1,
+ "timeout_min": 10,
+ "started_et": "2026-12-21 17:46:05",
+ "ended_et": "2026-12-21 17:46:10",
+ "minutes": 0.1,
+ "exit_code": 0,
+ "state": "done",
+ "final": true,
+ "out_files": 1,
+ "out_bytes": 1202,
+ "skipped": []
+}
