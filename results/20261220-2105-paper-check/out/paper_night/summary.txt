@@ -1,0 +1,6 @@
+Overnight Nasdaq log (F1d vs plain overnight long F1a) - PAPER ONLY, no orders. Updated 2026-12-19 21:24 ET
+Weak-close history: 489 sessions (HistData NSXUSD 466 sessions)
+F1d: 10 nights, mean R at 2x +0.151, total $ at 2x +2413, wins 60%, worst open loss $-599
+F1a: 27 nights, mean R at 2x -0.130, total $ at 2x +817, wins 44%, worst open loss $-609
+Backtest reference (2x): F1d +0.034 fit, +0.065/+0.003/+0.026 in 2022-23/2024/2025-26; F1a -0.012 in 2022-26.
+F1d earns a re-test only if, after ~70 nights, it beats F1a and stays above 0 at 2x.

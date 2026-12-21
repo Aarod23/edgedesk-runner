@@ -1,0 +1,6 @@
+Paper N2 tracker, 17 trade days since 2026-10-29 (17 new this run). Paper only, no orders.
+Lucid Daily (EOD) | N2 doubled on strong opens: eval, balance +3581, accounts bought 1, paid to you $0, fees $90.4, net $-90
+Lucid Daily (EOD) | N $250: eval, balance +1607, accounts bought 1, paid to you $0, fees $90.4, net $-90
+Lucid Flex | N2 doubled on strong opens: eval, balance +3581, accounts bought 1, paid to you $0, fees $89.9, net $-90
+Lucid Flex | N $250: eval, balance +1607, accounts bought 1, paid to you $0, fees $89.9, net $-90
+New days: 2026-10-29 S -0.93R strong x2 (1 ct, $risk/ct 405), 2026-11-02 S -0.90R (1 ct, $risk/ct 410), 2026-11-03 L -0.09R strong x2 (1 ct, $risk/ct 452), 2026-11-05 S +2.90R strong x2 (1 ct, $risk/ct 451), 2026-11-09 L +2.20R strong x2 (1 ct, $risk/ct 494), 2026-11-16 S +0.65R strong x2 (0 ct, $risk/ct 574), 2026-11-19 L -1.00R strong x2 (0 ct, $risk/ct 613), 2026-11-20 S -0.89R strong x2 (0 ct, $risk/ct 685), 2026-11-24 S -0.44R (0 ct, $risk/ct 771), 2026-11-25 S -0.54R strong x2 (0 ct, $risk/ct 768), 2026-11-30 L +0.30R (0 ct, $risk/ct 740), 2026-12-07 S -0.22R (0 ct, $risk/ct 682), 2026-12-08 L -0.54R (0 ct, $risk/ct 653), 2026-12-11 L +0.36R (0 ct, $risk/ct 682), 2026-12-14 L -0.30R strong x2 (0 ct, $risk/ct 631), 2026-12-16 L -1.02R (0 ct, $risk/ct 549), 2026-12-17 L +1.80R strong x2 (0 ct, $risk/ct 554)

@@ -1,0 +1,145 @@
+[runner] 20261220-2105-paper-check try 1 started 2026-12-20 21:05:35 ET, limit 20 min
+== ls paper_n2
+total 24
+drwxr-xr-x   5 arod  staff   160 Dec 19 21:24 .
+drwxr-xr-x  36 arod  staff  1152 Dec 20 21:04 ..
+-rw-r--r--   1 arod  staff   829 Dec 19 21:24 state.json
+-rw-r--r--   1 arod  staff  1360 Dec 19 21:24 summary.txt
+-rw-r--r--   1 arod  staff  1179 Dec 19 21:24 trades.csv
+== ls paper_night
+total 56
+drwxr-xr-x   5 arod  staff    160 Dec 19 21:24 .
+drwxr-xr-x  36 arod  staff   1152 Dec 20 21:04 ..
+-rw-r--r--   1 arod  staff  18244 Dec 19 21:24 state.json
+-rw-r--r--   1 arod  staff    546 Dec 19 21:24 summary.txt
+-rw-r--r--   1 arod  staff   3011 Dec 19 21:24 trades.csv
+== ls paper_n2_code
+total 40
+drwxr-xr-x   5 arod  staff   160 Dec 19 21:23 .
+drwxr-xr-x  36 arod  staff  1152 Dec 20 21:04 ..
+-rw-r--r--   1 arod  staff  1917 Dec 19 21:23 README.md
+-rw-r--r--   1 arod  staff   460 Dec 19 21:23 news_days.txt
+-rw-r--r--   1 arod  staff  9810 Dec 19 21:23 paper_n2.py
+== ls paper_night_code
+total 40
+drwxr-xr-x   5 arod  staff    160 Dec 19 21:23 .
+drwxr-xr-x  36 arod  staff   1152 Dec 20 21:04 ..
+-rw-r--r--   1 arod  staff   1241 Dec 19 21:23 README.md
+-rw-r--r--   1 arod  staff  10288 Dec 19 21:23 paper_night.py
+-rw-r--r--   1 arod  staff    366 Dec 19 21:23 run_paper.sh
+== paper_n2/summary.txt
+Paper N2 tracker, 17 trade days since 2026-10-29 (17 new this run). Paper only, no orders.
+Lucid Daily (EOD) | N2 doubled on strong opens: eval, balance +3581, accounts bought 1, paid to you $0, fees $90.4, net $-90
+Lucid Daily (EOD) | N $250: eval, balance +1607, accounts bought 1, paid to you $0, fees $90.4, net $-90
+Lucid Flex | N2 doubled on strong opens: eval, balance +3581, accounts bought 1, paid to you $0, fees $89.9, net $-90
+Lucid Flex | N $250: eval, balance +1607, accounts bought 1, paid to you $0, fees $89.9, net $-90
+New days: 2026-10-29 S -0.93R strong x2 (1 ct, $risk/ct 405), 2026-11-02 S -0.90R (1 ct, $risk/ct 410), 2026-11-03 L -0.09R strong x2 (1 ct, $risk/ct 452), 2026-11-05 S +2.90R strong x2 (1 ct, $risk/ct 451), 2026-11-09 L +2.20R strong x2 (1 ct, $risk/ct 494), 2026-11-16 S +0.65R strong x2 (0 ct, $risk/ct 574), 2026-11-19 L -1.00R strong x2 (0 ct, $risk/ct 613), 2026-11-20 S -0.89R strong x2 (0 ct, $risk/ct 685), 2026-11-24 S -0.44R (0 ct, $risk/ct 771), 2026-11-25 S -0.54R strong x2 (0 ct, $risk/ct 768), 2026-11-30 L +0.30R (0 ct, $risk/ct 740), 2026-12-07 S -0.22R (0 ct, $risk/ct 682), 2026-12-08 L -0.54R (0 ct, $risk/ct 653), 2026-12-11 L +0.36R (0 ct, $risk/ct 682), 2026-12-14 L -0.30R strong x2 (0 ct, $risk/ct 631), 2026-12-16 L -1.02R (0 ct, $risk/ct 549), 2026-12-17 L +1.80R strong x2 (0 ct, $risk/ct 554)
+== paper_n2/trades.csv tail
+2026-11-25,-1,True,25213.0,383.87,25410.87,-0.5155,-0.5417,-197.87
+2026-11-30,1,False,27064.75,369.88,27185.25,0.3258,0.2965,-172.5
+2026-12-07,-1,False,26409.75,341.03,26474.25,-0.1891,-0.2201,-110.75
+2026-12-08,1,False,26658.25,326.59,26493.91,-0.5032,-0.5358,-164.34
+2026-12-11,1,False,26164.25,340.98,26296.0,0.3864,0.3557,-141.0
+2026-12-14,1,True,26538.0,315.64,26454.36,-0.265,-0.2986,-83.64
+2026-12-16,1,False,26417.75,274.72,26147.53,-0.9836,-1.0221,-270.22
+2026-12-17,1,True,27105.0,277.08,27613.25,1.8343,1.7952,-30.0
+== paper_night/summary.txt
+Overnight Nasdaq log (F1d vs plain overnight long F1a) - PAPER ONLY, no orders. Updated 2026-12-19 21:24 ET
+Weak-close history: 489 sessions (HistData NSXUSD 466 sessions)
+F1d: 10 nights, mean R at 2x +0.151, total $ at 2x +2413, wins 60%, worst open loss $-599
+F1a: 27 nights, mean R at 2x -0.130, total $ at 2x +817, wins 44%, worst open loss $-609
+Backtest reference (2x): F1d +0.034 fit, +0.065/+0.003/+0.026 in 2022-23/2024/2025-26; F1a -0.012 in 2022-26.
+F1d earns a re-test only if, after ~70 nights, it beats F1a and stays above 0 at 2x.
+== paper_night/trades.csv tail
+2026-12-11,F1d,-0.0031,,25974.0,26070.75,458.31,0.2111,0.1884,0.0,0.0,-0.0
+2026-12-15,F1a,-0.0059,,26323.0,26492.75,394.42,0.4304,0.4036,0.0,0.0,-0.0
+2026-12-15,F1d,-0.0059,,26323.0,26492.75,394.42,0.4304,0.4036,0.0,0.0,-0.0
+2026-12-16,F1a,-0.00922,,26111.75,26371.75,342.29,0.7596,0.7289,1.0,499.01,-599.0
+2026-12-16,F1d,-0.00922,,26111.75,26371.75,342.29,0.7596,0.7289,1.0,499.01,-599.0
+2026-12-17,F1a,-0.00273,,26608.5,26977.5,335.91,1.0985,1.0666,1.0,716.57,-214.5
+2026-12-17,F1d,-0.00273,,26608.5,26977.5,335.91,1.0985,1.0666,1.0,716.57,-214.5
+2026-12-18,F1a,0.00156,,27476.75,27590.25,333.61,0.3402,0.3072,1.0,204.97,-212.0
+== crontab -l
+run.sh: line 10: /usr/bin/crontab: Operation not permitted
+== other logs mentioning paper
+-rw-r--r--  1 arod  staff  186771 Dec 20 21:03 /Users/arod/EdgeDesk/host.log
+== yfinance
+Traceback (most recent call last):
+  File "/Users/arod/EdgeDesk/.venv/lib/python3.12/site-packages/yfinance/_http.py", line 23, in <module>
+    from curl_cffi import requests as _curl_backend
+  File "/Users/arod/EdgeDesk/.venv/lib/python3.12/site-packages/curl_cffi/__init__.py", line 84, in <module>
+    from .requests import (
+  File "/Users/arod/EdgeDesk/.venv/lib/python3.12/site-packages/curl_cffi/requests/__init__.py", line 39, in <module>
+    from .cache import CacheBackend, FileCacheBackend
+  File "/Users/arod/EdgeDesk/.venv/lib/python3.12/site-packages/curl_cffi/requests/cache.py", line 18, in <module>
+    from .cookies import Cookies
+ModuleNotFoundError: No module named 'curl_cffi.requests.cookies'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+  File "/Users/arod/EdgeDesk/.venv/lib/python3.12/site-packages/yfinance/__init__.py", line 23, in <module>
+    from .search import Search
+  File "/Users/arod/EdgeDesk/.venv/lib/python3.12/site-packages/yfinance/search.py", line 27, in <module>
+    from .data import YfData
+  File "/Users/arod/EdgeDesk/.venv/lib/python3.12/site-packages/yfinance/data.py", line 6, in <module>
+    from ._http import requests, new_session, is_supported_session, cookie_jar
+  File "/Users/arod/EdgeDesk/.venv/lib/python3.12/site-packages/yfinance/_http.py", line 27, in <module>
+    import requests as _requests_backend
+  File "/Users/arod/EdgeDesk/.venv/lib/python3.12/site-packages/requests/__init__.py", line 158, in <module>
+    from . import packages, utils
+  File "/Users/arod/EdgeDesk/.venv/lib/python3.12/site-packages/requests/utils.py", line 62, in <module>
+    from .cookies import cookiejar_from_dict
+ModuleNotFoundError: No module named 'requests.cookies'
+== dry run on copies
+    from .requests import (
+  File "/Users/arod/EdgeDesk/.venv/lib/python3.12/site-packages/curl_cffi/requests/__init__.py", line 39, in <module>
+    from .cache import CacheBackend, FileCacheBackend
+  File "/Users/arod/EdgeDesk/.venv/lib/python3.12/site-packages/curl_cffi/requests/cache.py", line 18, in <module>
+    from .cookies import Cookies
+ModuleNotFoundError: No module named 'curl_cffi.requests.cookies'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/arod/EdgeDesk/paper_n2_code/paper_n2.py", line 156, in <module>
+    main()
+  File "/Users/arod/EdgeDesk/paper_n2_code/paper_n2.py", line 136, in main
+    new = [t for t in trades(load_bars(a.csv)) if t['date'] not in news]
+                             ^^^^^^^^^^^^^^^^
+  File "/Users/arod/EdgeDesk/paper_n2_code/paper_n2.py", line 39, in load_bars
+    import yfinance as yf
+  File "/Users/arod/EdgeDesk/.venv/lib/python3.12/site-packages/yfinance/__init__.py", line 23, in <module>
+    from .search import Search
+  File "/Users/arod/EdgeDesk/.venv/lib/python3.12/site-packages/yfinance/search.py", line 27, in <module>
+    from .data import YfData
+  File "/Users/arod/EdgeDesk/.venv/lib/python3.12/site-packages/yfinance/data.py", line 6, in <module>
+    from ._http import requests, new_session, is_supported_session, cookie_jar
+  File "/Users/arod/EdgeDesk/.venv/lib/python3.12/site-packages/yfinance/_http.py", line 27, in <module>
+    import requests as _requests_backend
+  File "/Users/arod/EdgeDesk/.venv/lib/python3.12/site-packages/requests/__init__.py", line 158, in <module>
+    from . import packages, utils
+  File "/Users/arod/EdgeDesk/.venv/lib/python3.12/site-packages/requests/utils.py", line 62, in <module>
+    from .cookies import cookiejar_from_dict
+ModuleNotFoundError: No module named 'requests.cookies'
+  File "/Users/arod/EdgeDesk/paper_night_code/paper_night.py", line 167, in <module>
+    main()
+  File "/Users/arod/EdgeDesk/paper_night_code/paper_night.py", line 110, in main
+    Y = yahoo_sessions(a.csv); days = sorted(d for d in Y if d.weekday() < 5)
+        ^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/arod/EdgeDesk/paper_night_code/paper_night.py", line 39, in yahoo_sessions
+    import yfinance as yf
+  File "/Users/arod/EdgeDesk/.venv/lib/python3.12/site-packages/yfinance/__init__.py", line 23, in <module>
+    from .search import Search
+  File "/Users/arod/EdgeDesk/.venv/lib/python3.12/site-packages/yfinance/search.py", line 27, in <module>
+    from .data import YfData
+  File "/Users/arod/EdgeDesk/.venv/lib/python3.12/site-packages/yfinance/data.py", line 6, in <module>
+    from ._http import requests, new_session, is_supported_session, cookie_jar
+  File "/Users/arod/EdgeDesk/.venv/lib/python3.12/site-packages/yfinance/_http.py", line 27, in <module>
+    import requests as _requests_backend
+  File "/Users/arod/EdgeDesk/.venv/lib/python3.12/site-packages/requests/__init__.py", line 158, in <module>
+    from . import packages, utils
+  File "/Users/arod/EdgeDesk/.venv/lib/python3.12/site-packages/requests/utils.py", line 62, in <module>
+    from .cookies import cookiejar_from_dict
+ModuleNotFoundError: No module named 'requests.cookies'

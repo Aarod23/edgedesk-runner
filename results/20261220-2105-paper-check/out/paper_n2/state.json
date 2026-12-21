@@ -1,0 +1,44 @@
+{
+ "updated": "2026-12-19 21:24:49.030843",
+ "start": "2026-10-29",
+ "trades": 17,
+ "added_this_run": 17,
+ "results": {
+  "Lucid Daily (EOD) | N2 doubled on strong opens": {
+   "stage": "eval",
+   "balance": 3581,
+   "accounts_bought": 1,
+   "fees": 90.4,
+   "paid_to_you": 0,
+   "net": -90,
+   "log": []
+  },
+  "Lucid Daily (EOD) | N $250": {
+   "stage": "eval",
+   "balance": 1607,
+   "accounts_bought": 1,
+   "fees": 90.4,
+   "paid_to_you": 0,
+   "net": -90,
+   "log": []
+  },
+  "Lucid Flex | N2 doubled on strong opens": {
+   "stage": "eval",
+   "balance": 3581,
+   "accounts_bought": 1,
+   "fees": 89.9,
+   "paid_to_you": 0,
+   "net": -90,
+   "log": []
+  },
+  "Lucid Flex | N $250": {
+   "stage": "eval",
+   "balance": 1607,
+   "accounts_bought": 1,
+   "fees": 89.9,
+   "paid_to_you": 0,
+   "net": -90,
+   "log": []
+  }
+ }
+}
