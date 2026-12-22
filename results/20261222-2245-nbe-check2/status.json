@@ -1,0 +1,17 @@
+{
+ "id": "20261222-2245-nbe-check2",
+ "runner": "1.1 (2026-12-20)",
+ "host": "arods-Mac-mini.local",
+ "title": "Read-only: did the engine restart cleanly with N-BE?",
+ "attempt": 1,
+ "timeout_min": 5,
+ "started_et": "2026-12-22 17:40:36",
+ "ended_et": "2026-12-22 17:40:41",
+ "minutes": 0.1,
+ "exit_code": 0,
+ "state": "done",
+ "final": true,
+ "out_files": 0,
+ "out_bytes": 0,
+ "skipped": []
+}
