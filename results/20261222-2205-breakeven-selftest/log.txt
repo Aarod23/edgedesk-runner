@@ -1,0 +1,55 @@
+[runner] 20261222-2205-breakeven-selftest try 1 started 2026-12-22 16:48:06 ET, limit 10 min
+125:    {"id": "prop-futures", "name": "Prop challenge (futures)", "args": {}},
+126:    {"id": "prop-fut-b", "name": "Futures B: MES only", "args": {"only": ["MES"], "oneMaxUsd": 0}, "note": "Same as A, but trades micro S&P (MES) only (and never the 1-contract-up-to-$1,000 allowa
+127:    {"id": "prop-fut-c", "name": "Futures C: trades news days", "args": {"skipNews": False}, "note": "Same as A, but does not sit out CPI, jobs, PPI and Fed days."},
+128:    {"id": "prop-fut-d", "name": "Futures D: $350 risk", "args": {"riskUsd": 350}, "note": "Same as A, but risks $350 per trade instead of $500."},
+129:    {"id": "prop-fut-r", "name": "Futures R: real-world rehearsal", "args": {"delayMin": 1}, "note": "Same rules as A, run as a strict rehearsal of a real evaluation: every entry reaches the marke
+130:    {"id": "prop-fut-f", "name": "Futures F: skip quiet days", "args": {"minStopPct": 0.4}, "note": "Same as A, but sits out a contract on days when its stop is under 0.4% of price, when costs eat
+131:    {"id": "prop-fut-e", "name": "Futures E: 15-minute range", "args": {"orMinutes": 15}, "note": "Same as A (direction still from the first 5-minute bar), but the breakout level is the 9:30-9:45 
+132:    {"id": "prop-fut-g", "name": "Futures G: trend breakout (MNQ)", "args": {"strategy": "trendnoise", "only": ["MNQ"], "riskUsd": 350, "oneMaxUsd": 700},
+135:    {"id": "prop-fut-flip", "name": "Futures Flip: reverse when wrong", "args": {"flip": True},
+137:    {"id": "prop-fut-asia", "name": "Night: Asia open (8 PM)", "night": {"days": [6, 0, 1, 2, 3], "open": 20 * 60, "flat": 23 * 60 + 30},
+140:    {"id": "prop-fut-london", "name": "Night: London open (3 AM)", "night": {"days": [0, 1, 2, 3, 4], "open": 3 * 60, "flat": 8 * 60 + 55},
+143:    {"id": "prop-fut-h", "name": "Futures H: strong opens only", "args": {"gFilter": True},
+145:    {"id": "prop-fut-n", "name": "Futures N: MNQ only, $350 risk", "args": {"only": ["MNQ"], "riskUsd": 350, "oneMaxUsd": 700, "keepAliveDays": 21},
+/Users/arod/EdgeDesk/runner/work/20261222-2205-breakeven-selftest/job/apply_breakeven.py:63: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  NY = "America/New_York"; now = pd.Timestamp.now(tz=NY); today = now.normalize(); prev = today - pd.Timedelta(days=1)
+/Users/arod/EdgeDesk/runner/work/20261222-2205-breakeven-selftest/job/apply_breakeven.py:65: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  idx = pd.date_range(d + pd.Timedelta(hours=9, minutes=30), periods=len(path), freq="1min", tz=NY)
+/Users/arod/EdgeDesk/runner/work/20261222-2205-breakeven-selftest/job/apply_breakeven.py:76: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  di = pd.date_range(today - pd.Timedelta(days=40), prev, freq="D"); dcols = {}
+Traceback (most recent call last):
+  File "/Users/arod/EdgeDesk/.venv/lib/python3.12/site-packages/yfinance/_http.py", line 23, in <module>
+    from curl_cffi import requests as _curl_backend
+  File "/Users/arod/EdgeDesk/.venv/lib/python3.12/site-packages/curl_cffi/__init__.py", line 84, in <module>
+    from .requests import (
+  File "/Users/arod/EdgeDesk/.venv/lib/python3.12/site-packages/curl_cffi/requests/__init__.py", line 39, in <module>
+    from .cache import CacheBackend, FileCacheBackend
+  File "/Users/arod/EdgeDesk/.venv/lib/python3.12/site-packages/curl_cffi/requests/cache.py", line 18, in <module>
+    from .cookies import Cookies
+ModuleNotFoundError: No module named 'curl_cffi.requests.cookies'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/arod/EdgeDesk/runner/work/20261222-2205-breakeven-selftest/job/apply_breakeven.py", line 94, in <module>
+    checks.append(("no beAtR, %d-point rally: same output as before" % peak, same(run(O, peak, False), run(N, peak, False))))
+                                                                                  ^^^^^^^^^^^^^^^^^^^
+  File "/Users/arod/EdgeDesk/runner/work/20261222-2205-breakeven-selftest/job/apply_breakeven.py", line 88, in run
+    ns["fut"](a)
+  File "/Users/arod/EdgeDesk/runner/work/20261222-2205-breakeven-selftest/tmp/s/trader.py", line 762, in fut
+    import yfinance as yf
+  File "/Users/arod/EdgeDesk/.venv/lib/python3.12/site-packages/yfinance/__init__.py", line 23, in <module>
+    from .search import Search
+  File "/Users/arod/EdgeDesk/.venv/lib/python3.12/site-packages/yfinance/search.py", line 27, in <module>
+    from .data import YfData
+  File "/Users/arod/EdgeDesk/.venv/lib/python3.12/site-packages/yfinance/data.py", line 6, in <module>
+    from ._http import requests, new_session, is_supported_session, cookie_jar
+  File "/Users/arod/EdgeDesk/.venv/lib/python3.12/site-packages/yfinance/_http.py", line 27, in <module>
+    import requests as _requests_backend
+  File "/Users/arod/EdgeDesk/.venv/lib/python3.12/site-packages/requests/__init__.py", line 158, in <module>
+    from . import packages, utils
+  File "/Users/arod/EdgeDesk/.venv/lib/python3.12/site-packages/requests/utils.py", line 62, in <module>
+    from .cookies import cookiejar_from_dict
+ModuleNotFoundError: No module named 'requests.cookies'
+NOT APPLIED: self-test could not run: No module named 'requests.cookies'
