@@ -1,0 +1,6 @@
+[runner] 20261222-2240-nbe-check try 1 started 2026-12-22 17:39:05 ET, limit 5 min
+1
+3
+[2026-12-22 17:35:36] Claude gave no JSON: You've hit your weekly limit · resets Dec 24 at 9am (America/New_York) · out of usage credits
+[2026-12-22 17:35:36] Claude's own bot: no decision
+[2026-12-22 17:35:36] Market trader: after-close review for 2026-12-22
