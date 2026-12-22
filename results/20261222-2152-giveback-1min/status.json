@@ -1,0 +1,17 @@
+{
+ "id": "20261222-2152-giveback-1min",
+ "runner": "1.1 (2026-12-20)",
+ "host": "arods-Mac-mini.local",
+ "title": "Part G check: give-back exit on 1-minute bars (research only)",
+ "attempt": 1,
+ "timeout_min": 60,
+ "started_et": "2026-12-22 16:37:05",
+ "ended_et": "2026-12-22 16:37:41",
+ "minutes": 0.6,
+ "exit_code": 0,
+ "state": "done",
+ "final": true,
+ "out_files": 1,
+ "out_bytes": 130575,
+ "skipped": []
+}
