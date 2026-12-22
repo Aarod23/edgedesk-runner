@@ -1,0 +1,70 @@
+[runner] 20261222-2215-breakeven-selftest2 try 1 started 2026-12-22 16:50:04 ET, limit 10 min
+125:    {"id": "prop-futures", "name": "Prop challenge (futures)", "args": {}},
+126:    {"id": "prop-fut-b", "name": "Futures B: MES only", "args": {"only": ["MES"], "oneMaxUsd": 0}, "note": "Same as A, but trades micro S&P (MES) only (and never the 1-contract-up-to-$1,000 allowa
+127:    {"id": "prop-fut-c", "name": "Futures C: trades news days", "args": {"skipNews": False}, "note": "Same as A, but does not sit out CPI, jobs, PPI and Fed days."},
+128:    {"id": "prop-fut-d", "name": "Futures D: $350 risk", "args": {"riskUsd": 350}, "note": "Same as A, but risks $350 per trade instead of $500."},
+129:    {"id": "prop-fut-r", "name": "Futures R: real-world rehearsal", "args": {"delayMin": 1}, "note": "Same rules as A, run as a strict rehearsal of a real evaluation: every entry reaches the marke
+130:    {"id": "prop-fut-f", "name": "Futures F: skip quiet days", "args": {"minStopPct": 0.4}, "note": "Same as A, but sits out a contract on days when its stop is under 0.4% of price, when costs eat
+131:    {"id": "prop-fut-e", "name": "Futures E: 15-minute range", "args": {"orMinutes": 15}, "note": "Same as A (direction still from the first 5-minute bar), but the breakout level is the 9:30-9:45 
+132:    {"id": "prop-fut-g", "name": "Futures G: trend breakout (MNQ)", "args": {"strategy": "trendnoise", "only": ["MNQ"], "riskUsd": 350, "oneMaxUsd": 700},
+135:    {"id": "prop-fut-flip", "name": "Futures Flip: reverse when wrong", "args": {"flip": True},
+137:    {"id": "prop-fut-asia", "name": "Night: Asia open (8 PM)", "night": {"days": [6, 0, 1, 2, 3], "open": 20 * 60, "flat": 23 * 60 + 30},
+140:    {"id": "prop-fut-london", "name": "Night: London open (3 AM)", "night": {"days": [0, 1, 2, 3, 4], "open": 3 * 60, "flat": 8 * 60 + 55},
+143:    {"id": "prop-fut-h", "name": "Futures H: strong opens only", "args": {"gFilter": True},
+145:    {"id": "prop-fut-n", "name": "Futures N: MNQ only, $350 risk", "args": {"only": ["MNQ"], "riskUsd": 350, "oneMaxUsd": 700, "keepAliveDays": 21},
+/Users/arod/EdgeDesk/runner/work/20261222-2215-breakeven-selftest2/job/apply_breakeven.py:66: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  NY = "America/New_York"; now = pd.Timestamp.now(tz=NY); today = now.normalize(); prev = today - pd.Timedelta(days=1)
+/Users/arod/EdgeDesk/runner/work/20261222-2215-breakeven-selftest2/job/apply_breakeven.py:68: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  idx = pd.date_range(d + pd.Timedelta(hours=9, minutes=30), periods=len(path), freq="1min", tz=NY)
+/Users/arod/EdgeDesk/runner/work/20261222-2215-breakeven-selftest2/job/apply_breakeven.py:79: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  di = pd.date_range(today - pd.Timedelta(days=40), prev, freq="D"); dcols = {}
+/Users/arod/EdgeDesk/runner/work/20261222-2215-breakeven-selftest2/job/apply_breakeven.py:66: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  NY = "America/New_York"; now = pd.Timestamp.now(tz=NY); today = now.normalize(); prev = today - pd.Timedelta(days=1)
+/Users/arod/EdgeDesk/runner/work/20261222-2215-breakeven-selftest2/job/apply_breakeven.py:68: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  idx = pd.date_range(d + pd.Timedelta(hours=9, minutes=30), periods=len(path), freq="1min", tz=NY)
+/Users/arod/EdgeDesk/runner/work/20261222-2215-breakeven-selftest2/job/apply_breakeven.py:79: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  di = pd.date_range(today - pd.Timedelta(days=40), prev, freq="D"); dcols = {}
+/Users/arod/EdgeDesk/runner/work/20261222-2215-breakeven-selftest2/job/apply_breakeven.py:66: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  NY = "America/New_York"; now = pd.Timestamp.now(tz=NY); today = now.normalize(); prev = today - pd.Timedelta(days=1)
+/Users/arod/EdgeDesk/runner/work/20261222-2215-breakeven-selftest2/job/apply_breakeven.py:68: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  idx = pd.date_range(d + pd.Timedelta(hours=9, minutes=30), periods=len(path), freq="1min", tz=NY)
+/Users/arod/EdgeDesk/runner/work/20261222-2215-breakeven-selftest2/job/apply_breakeven.py:79: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  di = pd.date_range(today - pd.Timedelta(days=40), prev, freq="D"); dcols = {}
+/Users/arod/EdgeDesk/runner/work/20261222-2215-breakeven-selftest2/job/apply_breakeven.py:66: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  NY = "America/New_York"; now = pd.Timestamp.now(tz=NY); today = now.normalize(); prev = today - pd.Timedelta(days=1)
+/Users/arod/EdgeDesk/runner/work/20261222-2215-breakeven-selftest2/job/apply_breakeven.py:68: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  idx = pd.date_range(d + pd.Timedelta(hours=9, minutes=30), periods=len(path), freq="1min", tz=NY)
+/Users/arod/EdgeDesk/runner/work/20261222-2215-breakeven-selftest2/job/apply_breakeven.py:79: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  di = pd.date_range(today - pd.Timedelta(days=40), prev, freq="D"); dcols = {}
+/Users/arod/EdgeDesk/runner/work/20261222-2215-breakeven-selftest2/job/apply_breakeven.py:66: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  NY = "America/New_York"; now = pd.Timestamp.now(tz=NY); today = now.normalize(); prev = today - pd.Timedelta(days=1)
+/Users/arod/EdgeDesk/runner/work/20261222-2215-breakeven-selftest2/job/apply_breakeven.py:68: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  idx = pd.date_range(d + pd.Timedelta(hours=9, minutes=30), periods=len(path), freq="1min", tz=NY)
+/Users/arod/EdgeDesk/runner/work/20261222-2215-breakeven-selftest2/job/apply_breakeven.py:79: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  di = pd.date_range(today - pd.Timedelta(days=40), prev, freq="D"); dcols = {}
+/Users/arod/EdgeDesk/runner/work/20261222-2215-breakeven-selftest2/job/apply_breakeven.py:66: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  NY = "America/New_York"; now = pd.Timestamp.now(tz=NY); today = now.normalize(); prev = today - pd.Timedelta(days=1)
+/Users/arod/EdgeDesk/runner/work/20261222-2215-breakeven-selftest2/job/apply_breakeven.py:68: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  idx = pd.date_range(d + pd.Timedelta(hours=9, minutes=30), periods=len(path), freq="1min", tz=NY)
+/Users/arod/EdgeDesk/runner/work/20261222-2215-breakeven-selftest2/job/apply_breakeven.py:79: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  di = pd.date_range(today - pd.Timedelta(days=40), prev, freq="D"); dcols = {}
+/Users/arod/EdgeDesk/runner/work/20261222-2215-breakeven-selftest2/job/apply_breakeven.py:66: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  NY = "America/New_York"; now = pd.Timestamp.now(tz=NY); today = now.normalize(); prev = today - pd.Timedelta(days=1)
+/Users/arod/EdgeDesk/runner/work/20261222-2215-breakeven-selftest2/job/apply_breakeven.py:68: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  idx = pd.date_range(d + pd.Timedelta(hours=9, minutes=30), periods=len(path), freq="1min", tz=NY)
+/Users/arod/EdgeDesk/runner/work/20261222-2215-breakeven-selftest2/job/apply_breakeven.py:79: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  di = pd.date_range(today - pd.Timedelta(days=40), prev, freq="D"); dcols = {}
+/Users/arod/EdgeDesk/runner/work/20261222-2215-breakeven-selftest2/job/apply_breakeven.py:66: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  NY = "America/New_York"; now = pd.Timestamp.now(tz=NY); today = now.normalize(); prev = today - pd.Timedelta(days=1)
+/Users/arod/EdgeDesk/runner/work/20261222-2215-breakeven-selftest2/job/apply_breakeven.py:68: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  idx = pd.date_range(d + pd.Timedelta(hours=9, minutes=30), periods=len(path), freq="1min", tz=NY)
+/Users/arod/EdgeDesk/runner/work/20261222-2215-breakeven-selftest2/job/apply_breakeven.py:79: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  di = pd.date_range(today - pd.Timedelta(days=40), prev, freq="D"); dcols = {}
+OK   no beAtR, 8-point rally: same output as before
+OK   no beAtR, 3-point rally: same output as before
+OK   old code takes the 9:35 breakout (fill [20011.0]) and is not stopped by 10:00
+FAIL beAtR 0.3, 8-point rally (0.4R) then fall: exits at breakeven ([])
+FAIL breakeven exit costs only fees and a tick (pnl [])
+OK   breakeven exit leaves no position open
+OK   beAtR 0.3, 3-point rally (0.15R): same trades as book N
+NOT APPLIED: a self-test failed; nothing changed
