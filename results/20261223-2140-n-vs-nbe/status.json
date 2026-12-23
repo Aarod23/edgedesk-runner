@@ -1,0 +1,17 @@
+{
+ "id": "20261223-2140-n-vs-nbe",
+ "runner": "1.1 (2026-12-20)",
+ "host": "arods-Mac-mini.local",
+ "title": "Read-only: N vs N-BE trades on Dec 23",
+ "attempt": 1,
+ "timeout_min": 5,
+ "started_et": "2026-12-23 16:39:04",
+ "ended_et": "2026-12-23 16:39:09",
+ "minutes": 0.1,
+ "exit_code": 0,
+ "state": "done",
+ "final": true,
+ "out_files": 0,
+ "out_bytes": 0,
+ "skipped": []
+}

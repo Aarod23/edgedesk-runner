@@ -1,0 +1,3 @@
+[runner] 20261223-2140-n-vs-nbe try 1 started 2026-12-23 16:39:04 ET, limit 5 min
+== prop-fut-n keys: ['added', 'benchmark', 'col', 'id', 'kind', 'lastReview', 'ledger', 'name', 'paper', 'prop', 'rules', 'trades', 'variant']
+== prop-fut-nbe keys: ['added', 'benchmark', 'col', 'id', 'kind', 'lastReview', 'ledger', 'name', 'paper', 'prop', 'rules', 'trades', 'variant']
