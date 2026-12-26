@@ -1,0 +1,7 @@
+time_et: 2026-12-26 10:36:31
+state: idle
+main: 6b1366cb21b4
+pending_jobs: 0
+jobs_done: 18
+runner: 1.1 (2026-12-20)
+last_error: 
