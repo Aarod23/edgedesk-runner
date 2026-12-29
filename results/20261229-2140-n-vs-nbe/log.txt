@@ -1,0 +1,9 @@
+[runner] 20261229-2140-n-vs-nbe try 1 started 2026-12-29 16:39:04 ET, limit 5 min
+== prop-fut-n keys: ['added', 'benchmark', 'col', 'id', 'kind', 'lastReview', 'ledger', 'name', 'oldRules', 'paper', 'prop', 'rules', 'trades', 'variant']
+{'date': '2026-12-28', 'time': '09:36', 'ticker': 'MNQ', 'action': 'Short', 'shares': 1, 'price': 28008.75, 'pnl': None, 'reason': 'Opening-range breakdown (28009.25-28097.00), first bar red. Stop 28326.38 (317.6 points), hold to the close.'}
+{'date': '2026-12-28', 'time': '15:55', 'ticker': 'MNQ', 'action': 'Cover', 'shares': 1, 'price': 28145.25, 'pnl': -274.0, 'reason': 'Flat by 3:55 PM.'}
+last ledger: {'date': '2026-12-28', 'cash': 49726.0}
+== prop-fut-nbe keys: ['added', 'benchmark', 'col', 'id', 'kind', 'lastReview', 'ledger', 'name', 'oldRules', 'paper', 'prop', 'rules', 'trades', 'variant']
+{'date': '2026-12-28', 'time': '09:36', 'ticker': 'MNQ', 'action': 'Short', 'shares': 1, 'price': 28008.75, 'pnl': None, 'reason': 'Opening-range breakdown (28009.25-28097.00), first bar red. Stop 28326.38 (317.6 points), hold to the close.'}
+{'date': '2026-12-28', 'time': '15:55', 'ticker': 'MNQ', 'action': 'Cover', 'shares': 1, 'price': 28145.25, 'pnl': -274.0, 'reason': 'Flat by 3:55 PM.'}
+last ledger: {'date': '2026-12-28', 'cash': 49726.0}
