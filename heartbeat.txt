@@ -1,0 +1,7 @@
+time_et: 2027-01-02 10:47:31
+state: idle
+main: e1ca87b419bb
+pending_jobs: 0
+jobs_done: 22
+runner: 1.1 (2026-12-20)
+last_error: 
